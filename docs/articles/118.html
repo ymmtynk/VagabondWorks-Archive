@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>iPhone (iOSアプリ）からテレビを操作してみる</title><link rel="stylesheet" href="../style.css"></head><body><main><h1>iPhone (iOSアプリ）からテレビを操作してみる</h1><aside class="source"><p>この記事は、Vagabond Worksの旧ウェブサイトから回収し、GitHub上にアーカイブしたものです。</p><p>元記事の公開日　2015年7月20日</p><p><a href="http://vagabondworks.jp/blog-entry-118.html">旧サイトの元記事</a></p></aside><p><a href="../index.html">記事一覧</a></p><div class="body">
+
+bCoreの開発がひと段落したので、ちょっと思い立って、bCore向けの開発機材を流用して、<br>iOSアプリからBLEを使って、赤外線リモコン信号をだしてテレビを操作する試作を行ってみた。<br><br><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Wm87VwuBypE" title="YouTube動画 Wm87VwuBypE" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen="allowfullscreen"></iframe></div><a href="https://www.youtube.com/watch?v=Wm87VwuBypE">YouTube動画 Wm87VwuBypE</a><br><br>BLEのモジュールに、FETと赤外線LED、電流制限抵抗をつけているだけの超簡単構造。<br>当初、６時間くらいでサクサクっとできるやろっと思って始めたところ、作ってみたらファーム側のソフトウェアタイマ割り込みのオーバーヘッドが大きく、方針変更で回路とファームを根本的に作り直したために結局１０時間もかかってしまった。<br>ファーム側では、NEC/AEHA/Sonyの各フォーマットに対応させてるが、iPhoneアプリ側はレグザのTVリモコンのみ実装。<br>赤外線の送信データはアプリ側で持っているので、アプリさえ書けば何でも操作できる。<br><br>現在は、ボタンのOn/Offで通信して、リピートコードをボタンOffまで連発させているが、この方式はあまりよろしくないので、定期的にボタンOn中にアプリ側からコマンドを送って、ペリフェラル側でコマンドが来ない場合にタイムアウトさせるような実装にしたほうがよさそう。<br><br>ちょっとした気分転換で作っただけなので、この先これをどうするかは未定。<br>ちゃんと作り込めばそこそこ便利に使えそうなんだけど、アプリを作り込むのがめんどくさすぎる。<br><br>
+
+
+
+</div>
+
+</main></body></html>

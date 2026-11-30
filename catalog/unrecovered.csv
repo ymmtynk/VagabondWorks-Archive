@@ -1,0 +1,8 @@
+種別,記事番号,元URL,理由
+旧サイト画像・添付,53,http://blog-imgs-43.fc2.com/v/a/g/vagabondworks/CIMG0608.jpg,curl: (28) Connection timed out after 2002 milliseconds
+外部資料,176,http://cache.nxp.com/documents/data_sheet/NTB0104.pdf?pspll=1,curl: (22) The requested URL returned error: 404
+外部資料,104,http://niconicogakkai.jp/niconico_gakkai2nd_press20120403.pdf,curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received
+外部資料,48,http://www.4dsystems.com.au/downloads/Semiconductors/GOLDELOX-SGC/Docs/GOLDELOX-SGC-COMMANDS-SIS-rev3.pdf,curl: (28) Connection timed out after 4522 milliseconds
+外部資料,48,http://www.4dsystems.com.au/downloads/Serial-Display-Modules/uLCD-144%28SGC%29/Docs/uLCD-144-SGC-DS-rev2.pdf,curl: (28) Connection timed out after 4542 milliseconds
+外部資料,"123,153,186,203",http://www.tij.co.jp/jp/lit/ds/symlink/drv8835.pdf,curl: (28) Connection timed out after 4079 milliseconds
+外部資料,64,http://www2.renesas.com/maps_download/pdf/S11032JJ4V0DS00.pdf,curl: (22) The requested URL returned error: 503

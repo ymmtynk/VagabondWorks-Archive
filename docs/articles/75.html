@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LCXX進捗</title><link rel="stylesheet" href="../style.css"></head><body><main><h1>LCXX進捗</h1><aside class="source"><p>この記事は、Vagabond Worksの旧ウェブサイトから回収し、GitHub上にアーカイブしたものです。</p><p>元記事の公開日　2011年9月24日</p><p><a href="http://vagabondworks.jp/blog-entry-75.html">旧サイトの元記事</a></p></aside><p><a href="../index.html">記事一覧</a></p><div class="body">
+
+モーターが納品されたのでメカの組み立てを再開する。。。<br>前に、Androidからの通信をモータードライバまで開通させた。<br><br><a href="https://www.youtube.com/watch?v=afcA3m1QGjk">YouTube動画（非公開） afcA3m1QGjk</a><br>・起動初期化時　白色（ちょっと青い）明滅<br>・モータードライバの初期化完了通信待ちで青明滅<br>・コマンドが来ると、明滅が緑に変わる。<br>　明滅スピードは司令速度に応じて早くなったり遅くなったりする。<br>・電源電圧が落ちると明滅色が　緑から赤になる。<br>・一定の電圧を切ると、赤の警告点滅に変わる。<br><br>フルカラーのLEDの輝度コントロールはモーターの電流制御の制御ループで<br>ソフト的にやっている。ここでちょっとハマった。<br>SH2/7125のPE12-15って、初期化時にある条件にハマるとHi-Zにロックされる。<br>詳しくは<a href="http://japan.renesas.com/support/faqs/faq_results/Q1000000-Q9999999/mpumcu/superh/MPUMCU_SH_412J.jsp">こちら</a>。<br>なんだこの残念な仕様は。。。<br><br><br><br>　<br><br>
+
+
+
+</div>
+
+</main></body></html>
