@@ -40,7 +40,7 @@ LCXから発展した24脚の電動スケートボード。設計、デモ、公
 
 [Smart 4WDS Racing](articles/139.md) · [mini.Rock](articles/191.md) · [bCoreMX](articles/188.md) · [bDriverMX](articles/189.md)
 
-### [ぶぎー](projects/boogie.md)
+### [1/7Scale ラジコンブギー（公式グッズ認定） ＆ iPhoneApp ブギウギブギー(bgwgBoogie)](projects/boogie.md)
 
 『宇宙兄弟』に登場する月面作業機QT-4Xを1/7スケールで再現。
 

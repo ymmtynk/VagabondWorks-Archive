@@ -1,4 +1,4 @@
-# ぶぎー
+# 1/7Scale ラジコンブギー（公式グッズ認定） ＆ iPhoneApp ブギウギブギー(bgwgBoogie)
 
 [作品一覧](../README.md)
 
