@@ -64,7 +64,6 @@ Autonomous Agent Farmの回顧録と、個別機体の記録です。
 - 2011年12月　[台北のテオ・ヤンセン展への招聘](articles/98.md)
 - 2012年5月　[第2回ニコニコ学会βの発表資料](articles/108.md)
 - 2015年11月　[国際ロボット展でのbCore展示](articles/143.md)
-- 2019年10月　[BARONDUINOの紹介](articles/205.md)
 
 [全199記事の目次](catalog/articles.md) · [HTML版の入口](docs/index.html)
 
