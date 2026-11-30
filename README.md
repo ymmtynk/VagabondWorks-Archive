@@ -64,4 +64,4 @@ Autonomous Agent Farmの回顧録と、個別機体の記録です。
 
 [全199記事の目次](catalog/articles.md) · [HTML版の入口](docs/index.html)
 
-HTML版はローカルプレビュー用です。画像・添付はレビュー時点では配布元を参照しています。
+HTML版はローカルプレビュー用です。回収できた画像・添付を `docs/assets/` に収録しています。
