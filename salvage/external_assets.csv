@@ -1,0 +1,10 @@
+﻿元URL,保存ファイル,バイト数,SHA-256,未取得理由
+http://cache.nxp.com/documents/data_sheet/NTB0104.pdf?pspll=1,,0,,curl: (22) The requested URL returned error: 404
+http://niconicogakkai.jp/niconico_gakkai2nd_press20120403.pdf,,0,,curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received
+http://static.tumblr.com/h1w57et/mLio2bjax/sec_about_fig.png,assets/29f38332bd01_sec_about_fig.png,62528,d1e323c61fbc9dc6c218a742a0d499aa170f01b77f4d15c199a97265a71c84d4,
+http://ww1.microchip.com/downloads/en/DeviceDoc/20001752C.pdf,assets/21aee3a5753d_20001752C.pdf,637341,e0157a8ec444a4705b8f1efe22728e7300ddeb9f829fb44a7027410504c2dd07,
+http://www.4dsystems.com.au/downloads/Semiconductors/GOLDELOX-SGC/Docs/GOLDELOX-SGC-COMMANDS-SIS-rev3.pdf,,0,,curl: (28) Connection timed out after 4522 milliseconds
+http://www.4dsystems.com.au/downloads/Serial-Display-Modules/uLCD-144%28SGC%29/Docs/uLCD-144-SGC-DS-rev2.pdf,,0,,curl: (28) Connection timed out after 4542 milliseconds
+http://www.tij.co.jp/jp/lit/ds/symlink/drv8835.pdf,,0,,curl: (28) Connection timed out after 4079 milliseconds
+http://www2.renesas.com/maps_download/pdf/S11032JJ4V0DS00.pdf,,0,,curl: (22) The requested URL returned error: 503
+https://user-images.githubusercontent.com/19830611/72323138-56d16780-36eb-11ea-8dac-087b128b5be9.png,assets/a6c3c08e2ead_72323138-56d16780-36eb-11ea-8dac-087b128b5be9.png,278685,7756a3d42ceba9b8b64354ce08fd427faf79652aefd4ed63120b1abc434cad11,
