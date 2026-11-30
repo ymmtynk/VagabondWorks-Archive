@@ -2,59 +2,61 @@
 
 人が乗る歩行ロボットから、機器に埋め込む小さな基板まで。Vagabond Worksで作ってきた機体と電子工作を、制作・展示・販売の記録とともに収録しています。
 
-## 歩行ロボット
+## 作品
 
-**LCX** — 人が乗って移動する歩行ロボット。脚機構の試作から、走行試験と展示までの記録が残っています。
+### bCore
 
-[機体の概要](articles/26.md) · [製作の記録](articles/40.md) · [台北での展示](articles/98.md)
+スマートフォンでモーターやサーボを操作する小型BLEモジュール。世代別の仕様、制御アプリ、作例をまとめています。
 
-**LCXX** — LCXに続く24脚の電動スケートボード。機体の設計、デモ映像、公開実演を辿れます。
+[初代](articles/123.md) · [Ver.1.10](articles/153.md) · [bCore2](articles/186.md) · [bCore3](articles/203.md) · [bCore4](articles/211.md) · [NKD](articles/160.md) · [bDriverM5](articles/207.md) · [作例集](articles/128.md)
 
-[機体の概要](articles/85.md) · [デモ映像](articles/84.md) · [台北での展示・実演](articles/98.md)
+### BARONDUINO
 
-**uLCX・uLCX2** — 机上サイズの歩行機を仮称「Desk Crawler」から開発。後継機とBLE操縦版までの記録です。
-
-[最初の試作](articles/53.md) · [uLCX](articles/97.md) · [uLCX2](articles/107.md) · [BLE操縦版](articles/115.md)
-
-**AAF** — Autonomous Agent Farmの回顧録。Beast3bとThe Absoluteの記録を収録。
-
-[回顧録](articles/119.md) · [Beast3b](articles/120.md) · [The Absolute](articles/121.md)
-
-## 電子工作・制御モジュール
-
-**bCore** — スマートフォンでモーターやサーボを操作する小型BLEモジュール。初代から第4世代までの仕様・作例・頒布の記録です。
-
-[初代](articles/123.md) · [Ver.1.10](articles/153.md) · [bCore2](articles/186.md) · [MX](articles/188.md) · [bCore3](articles/203.md) · [bCore4](articles/211.md)
-
-**BARONDUINO** — 機器の内部に埋め込むために開発した小型Arduino Uno互換基板。初期型とR2の記録を収録。
+機器内部への埋め込みを目的に開発した、小型Arduino Uno互換基板。
 
 [初期型](articles/205.md) · [R2](articles/208.md)
 
-**B5** — カスケード接続と構成の自動認識に対応した超小型サーボモジュール。
+### LCX
 
-[構成と仕様](articles/174.md)
+人が乗る歩行ロボット。脚機構の試作から、走行試験や展示までの記録です。
 
-**NEODUINO** — 7×5の小型ドットマトリクスLEDを搭載したArduino Uno互換基板。
+[機体の概要](articles/26.md) · [製作の記録](articles/40.md) · [台北のテオ・ヤンセン展](articles/98.md)
 
-[公開時の紹介](articles/210.md)
+### LCXX
 
-## 模型・ラジコン
+LCXから発展した24脚の電動スケートボード。設計、デモ、公開実演を辿れます。
 
-**QT-4X boogie** — 『宇宙兄弟』の月面作業機を1/7スケールで再現。機体の開発記録とiOS操作アプリのデモを収録。
+[機体の概要](articles/85.md) · [デモ映像](articles/84.md) · [台北のテオ・ヤンセン展](articles/98.md)
+
+### uLCX & uLCX2
+
+仮称「Desk Crawler」から始まった小型歩行機。uLCX2とBLE操縦版へ続きます。
+
+[初期試作](articles/53.md) · [uLCX](articles/97.md) · [uLCX2](articles/107.md) · [BLE操縦版](articles/115.md)
+
+### ミニ四駆関係
+
+四輪駆動・四輪操舵のスマホ改造、六輪駆動のmini.Rock、ミニ四駆向けのbCoreMXを収録。
+
+[Smart 4WDS Racing](articles/139.md) · [mini.Rock](articles/191.md) · [bCoreMX](articles/188.md) · [bDriverMX](articles/189.md)
+
+### ぶぎー
+
+『宇宙兄弟』に登場する月面作業機QT-4Xを1/7スケールで再現。
 
 [機体開発](articles/192.md) · [操作アプリと動画](articles/195.md)
 
-**Smart 4WDS Racing** — 市販のミニ四駆をスマートフォンで操縦できる四輪駆動・四輪操舵機に改造したシリーズ。
+### AAF関係
 
-[シリーズ概要](articles/139.md) · [mk.2](articles/137.md) · [mk.3](articles/141.md)
+Autonomous Agent Farmの回顧録と、個別機体の記録です。
 
-**mini.Rock** — ミニ四駆を題材にした六輪駆動の作例。
+[AAF回顧録](articles/119.md) · [Beast3b](articles/120.md) · [The Absolute](articles/121.md)
 
-[車体と駆動機構](articles/191.md)
+### その他
 
-**bCoreの作例** — 既存模型やプリント部品を使い、bCoreで小型のロボットや模型を操縦する作例集。
+小型サーボモジュール、LED付きマイコン基板など、個別の電子工作・試作を収録。
 
-[作例集](articles/128.md) · [μ川ロボ](articles/133.md) · [PLEN2を使った二足歩行機](articles/197.md)
+[B5](articles/174.md) · [NEODUINO](articles/210.md) · [iOSからテレビを操作](articles/118.md) · [壁ブラケット](articles/204.md)
 
 ## 展示・発表の記録
 
