@@ -1,6 +1,6 @@
 # 1/7Scale ラジコンブギー（公式グッズ認定） ＆ iPhoneApp ブギウギブギー(bgwgBoogie)
 
-[作品一覧](../README.md)
+[作品一覧に戻る](../README.md)
 
 ## 全体紹介・技術解説
 
