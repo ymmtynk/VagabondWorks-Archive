@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Land Crawlerの進捗 (2010/06/09)</title><link rel="stylesheet" href="../style.css"></head><body><main><h1>Land Crawlerの進捗 (2010/06/09)</h1><aside class="source"><p>この記事は、Vagabond Worksの旧ウェブサイトから回収し、GitHub上にアーカイブしたものです。</p><p>元記事の公開日　2010年6月10日</p><p><a href="http://vagabondworks.jp/blog-entry-22.html">旧サイトの元記事</a></p></aside><p><a href="../index.html">記事一覧</a></p><div class="body">
+
+走行状態では荷重が荒れるため、現状では操縦性の悪さの原因が<br>荷重検出処理の問題　なのか　荷重⇒駆動変換の問題　なのか　加減速処理の問題<br>なのか、問題の切り分けが困難で二進も三進もいかない。<br><br>ということで、アナログジョイスティックを有線でつけて、リモコン操作を<br>できるように機能追加してみた。有線にしたのは、暴走時にリモコンを<br>引き抜けば停止するようにできるから。リモコンを指せば、自動判別で<br>リモコンモードに、リモコンを抜けば勝手に荷重検出モードの初期状態<br>に移行する。<br><br>荷重検出処理以降の処理は、リモコンモードでも同じなので、リモコンモードで<br>調整をしてしまえば、あとの問題は荷重検出処理のフィルタリングのみになる。<br><br>とりあえず今日のところは↓こんな感じで動いている。<br><noscript><br><a href="http://video.fc2.com/payment.php?action=register&amp;type=introduction&amp;tk=TnpRNU9UZ3hORFU9&amp;id=201006099U1kA1y1&amp;v=201006099U1kA1y1">[高画質で再生]</a><br></noscript><noscript><a href="http://video.fc2.com/content/%E3%83%AA%E3%83%A2%E3%82%B3%E3%83%B3%E8%B5%B0%E8%A1%8C%E8%A9%A6%E9%A8%93/201006099U1kA1y1&amp;tk=TnpRNU9UZ3hORFU9">リモコン走行試験</a><br></noscript> <br><br><br>床にビニール地のマットを敷いてあるので人が乗っていないと結構滑る。<br>どうも、荷重⇒駆動変換のマッピングに問題がある感じ。<br><br>いかんせん振動がすごいので、＠マンションでは夜は絶対に動かせない。<br>夜間の作業用に　スイッチひとつで常に駆動系出力をニュートラルに固定<br>できる　ナイトモード　追加。<br><br><a href="https://blog-imgs-43.fc2.com/v/a/g/vagabondworks/CIMG0349.jpg" target="_blank"><img src="https://blog-imgs-43.fc2.com/v/a/g/vagabondworks/CIMG0349.jpg" alt="CIMG0349.jpg" border="0" width="320" height="240" loading="lazy"></a><br>リモコンも、アナログスティック部分だけでは持ちにくいので、手元にある部材を使って<br>簡単に工作をしてみたところとても持ちやすく、操縦しやすくなった。<br><br>
+
+
+
+</div>
+
+</main></body></html>

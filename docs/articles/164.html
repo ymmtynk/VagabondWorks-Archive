@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>bCoreNKD BGスクリプトプロジェクトのファイル構成</title><link rel="stylesheet" href="../style.css"></head><body><main><h1>bCoreNKD BGスクリプトプロジェクトのファイル構成</h1><aside class="source"><p>この記事は、Vagabond Worksの旧ウェブサイトから回収し、GitHub上にアーカイブしたものです。</p><p>元記事の公開日　2016年6月9日</p><p><a href="http://vagabondworks.jp/blog-entry-164.html">旧サイトの元記事</a></p></aside><p><a href="../index.html">記事一覧</a></p><div class="body">
+
+<strong>bCoreNKD BGスクリプトプロジェクトのファイル構成</strong><br><hr>ｂCoreNKDに搭載されている、BLE113のBGスクリプトプロジェクトファイルは４つのファイルで構成されます。<br><br><a href="https://blog-imgs-93.fc2.com/v/a/g/vagabondworks/image1.png" target="_blank"><img src="https://blog-imgs-93.fc2.com/v/a/g/vagabondworks/image1.png" alt="image1.png" border="0" width="753" height="414" loading="lazy"></a><br>↑サンプルスクリプトのプロジェクトファイル構成<br><br>各ファイルの名前は自由に設定できます。<br><br><span style="color:#cccccc"><table width="80%" bgcolor="black" border="1"><tr><td align="center">*.bgproj</td><td align="left">　プロジェクトの各ファイルを定義<br>　テキストエディタ等で編集</td></tr><tr><td align="center">*.(hardware).xml</td><td align="left">　BLE113の端子機能や内部機能設定をするXMLファイル<br>　テキストエディタ等で編集</td></tr><tr><td align="center">*.(gatt).xml</td><td align="left">　BLE113のBLE通信のGATTを設定をするXMLファイル<br>　テキストエディタ等で編集</td></tr><tr><td align="center">*.bgs</td><td align="left">　スクリプト本体、テクストエディタ等で編集</td></tr></table></span><br>*(hardware).xml、*(gatt).xml、*.bgsについては各サンプルスクリプトで解説するため、<br>ここでは*.bgproj についてのみ解説します。<br>Buildを行うと、プロジェクトファイルのあるフォルダ（つまりこのフォルダ）に、<br>　*.hex<br>　attributes.txt<br>　variable_memory_usage.txt<br>という3つのファイルが生成されます。<br><br><br><strong>BGプロジェクトファイルの中身</strong><hr>例えば、bCoreNDKSample_01.bgproj　をテキストエディタで開くと<br><br><br>となっています。<br>要するにXMLファイルで、<br>3行目　GATTの設定をしているXMLファイルの名前を設定<br>4行目　Hardwareの設定しているファイルの名前を設定<br>5行目　スクリプトファイルの名前を設定<br>6行目　Buildされるバイナリファイル(.hex)の名前を設定<br>7行目　使用するデバイスを設定<br>してあります。<br>各ファイルは、おそらく同じフォルダにある必要はないと思われますが、<br>迷子になる可能性があるので同一フォルダに入れておくほうが良いでしょう。<br>同じファイル名で使いまわしていると、目的外のファイルを編集してしまうことがある<br>ので面倒でもプロジェクトごとに変更しておくのが良いでしょう。<br>３～７行目の順番は任意で問題ありません。<br><br><br>
+
+
+
+</div>
+
+</main></body></html>

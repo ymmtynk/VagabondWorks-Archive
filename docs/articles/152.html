@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>bCoreのiOSホストアプリのサンプルコード</title><link rel="stylesheet" href="../style.css"></head><body><main><h1>bCoreのiOSホストアプリのサンプルコード</h1><aside class="source"><p>この記事は、Vagabond Worksの旧ウェブサイトから回収し、GitHub上にアーカイブしたものです。</p><p>元記事の公開日　2016年3月26日</p><p><a href="http://vagabondworks.jp/blog-entry-152.html">旧サイトの元記事</a></p></aside><p><a href="../index.html">記事一覧</a></p><div class="body">
+
+bCoreモジュールをiOSのアプリから操作するホストアプリのサンプルコードを公開します。<br><br>OSXのXCode7で利用可能なはずです。<br><a href="https://drive.google.com/file/d/0B8b-oplch57rYWF0SWF3WkhhbXM/view?usp=sharing">AppDelegate.swift</a><br><a href="https://drive.google.com/file/d/0B8b-oplch57rTXJyZTdOWFV2ODQ/view?usp=sharing">ViewController.swift</a><br><br>このアプリは、検査用のアプリで、接続可能な名前に"bCore_”と入っているアドバタイズ中のBLEデバイスを見つけると自動接続し、タイマを使って　LED、サーボ、モーターに指示値を送り続ける　というサンプルです。<br>かなり雑な作りですが、iOSアプリからデバイスの発見～接続～read/writeをするところまでの参考用です。<br>タイマ割り込み部分に適当なUIをつけることで、カスタマイズしたアプリを作れると思いますので参考にして下さい。<br>BLEについて知識がなくても流用することでだいたいのことはできるようになると思います。<br><br>なお、iOSのBLEアプリ開発を真面目に学びたい人は、<br><a href="http://www.amazon.co.jp/dp/4883379736">iOS×BLE Core Bluetoothプログラミング  堤 修一  (著), 松村 礼央 (著)</a><br>が断然おすすめです。bCoreの開発にもこの本を利用させていただきました。<br>（↑アフェリエイトリンクではありません。）<br><br>その他、コードサンプルとしては、<a href="https://sites.google.com/a/gclue.jp/swift-docs/ni-yinki100-ios">逆引きSwift(iOS編)</a>が非常に参考になります。<br>BLE関係については、<a href="https://sites.google.com/a/gclue.jp/swift-docs/ni-yinki100-ios/11-corebluetooth">11.coreBluetooth</a>を参考にして下さい。<br>
+
+
+
+</div>
+
+</main></body></html>
